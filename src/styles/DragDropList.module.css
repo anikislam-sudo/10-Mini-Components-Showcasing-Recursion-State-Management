@@ -1,0 +1,68 @@
+.container {
+  padding: 1rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.instruction {
+  color: #64748b;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.listContainer {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.5rem;
+  cursor: move;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.listItem:hover {
+  border-color: #3b82f6;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.listItem.dragging {
+  opacity: 0.5;
+  transform: rotate(5deg);
+}
+
+.listItem.dragOver {
+  border-color: #10b981;
+  background: #ecfdf5;
+  transform: scale(1.02);
+}
+
+.dragHandle {
+  color: #9ca3af;
+  margin-right: 0.75rem;
+  font-size: 1.5rem;
+  cursor: grab;
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+.itemText {
+  flex: 1;
+  font-weight: 500;
+  color: #374151;
+}

@@ -1,0 +1,70 @@
+.container {
+  padding: 1rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1.5rem;
+}
+
+.menuContainer {
+  max-width: 300px;
+}
+
+.menu {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.menuItem {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.menuItem:last-child {
+  border-bottom: none;
+}
+
+.menuButton {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: background-color 0.2s ease;
+  text-align: left;
+}
+
+.menuButton:hover {
+  background: #f1f5f9;
+}
+
+.icon {
+  font-size: 1.25rem;
+}
+
+.title {
+  flex: 1;
+  font-weight: 500;
+  color: #374151;
+}
+
+.expandIcon {
+  transition: transform 0.2s ease;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.expandIcon.expanded {
+  transform: rotate(90deg);
+}
+
+.children {
+  background: #f1f5f9;
+}

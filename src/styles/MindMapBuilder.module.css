@@ -1,0 +1,89 @@
+.container {
+  padding: 1rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.instruction {
+  color: #64748b;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.mindMapContainer {
+  padding: 2rem;
+  overflow: auto;
+  max-height: 500px;
+}
+
+.nodeContainer {
+  margin: 1rem 0;
+}
+
+.nodeCard {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  max-width: 300px;
+  transition: all 0.2s ease;
+}
+
+.nodeCard:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.15);
+}
+
+.nodeText {
+  flex: 1;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+}
+
+.editInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-weight: 500;
+  color: #374151;
+  background: transparent;
+}
+
+.nodeActions {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: 1rem;
+}
+
+.actionButton {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.actionButton:hover {
+  background: #2563eb;
+}
+
+.children {
+  border-left: 2px solid #e2e8f0;
+  padding-left: 2rem;
+  margin-top: 1rem;
+}

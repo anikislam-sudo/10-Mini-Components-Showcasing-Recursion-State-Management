@@ -1,0 +1,84 @@
+.container {
+  padding: 1rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1.5rem;
+}
+
+.jsonContainer {
+  background: #1e293b;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  font-family: "Courier New", monospace;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.jsonValue {
+  margin: 0.25rem 0;
+}
+
+.key {
+  color: #60a5fa;
+  font-weight: 500;
+}
+
+.string {
+  color: #34d399;
+}
+
+.number {
+  color: #fbbf24;
+}
+
+.boolean {
+  color: #f87171;
+}
+
+.null {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.toggleButton {
+  background: none;
+  border: none;
+  color: #e2e8f0;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0;
+  margin-right: 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.toggleButton:hover {
+  color: #60a5fa;
+}
+
+.objectContainer,
+.arrayContainer {
+  margin: 0.25rem 0;
+}
+
+.objectContent,
+.arrayContent {
+  border-left: 1px solid #374151;
+  margin-left: 0.5rem;
+  padding-left: 1rem;
+}
+
+.arrayItem {
+  display: flex;
+  align-items: flex-start;
+  margin: 0.25rem 0;
+}
+
+.arrayIndex {
+  color: #9ca3af;
+  margin-right: 0.5rem;
+  min-width: 20px;
+}
